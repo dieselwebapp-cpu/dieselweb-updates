@@ -1,0 +1,26 @@
+{
+  "aviso_global": {
+    "id": "aviso_test_01",
+    "titulo": "Bienvenidos a DieselWeb v1.3.0",
+    "mensaje": "Este es un aviso global de prueba enviado desde GitHub para todos los talleres.",
+    "fecha": "2026-12-18"
+  },
+  "avisos_particulares": {
+    "246759a03e2b2f63b52faaa81274837a73510fa7825e26a50c97c25471976e3d": {
+      "id": "priv_test_01",
+      "titulo": "Mensaje privado para tu equipo",
+      "mensaje": "Hola Lucas, este aviso particular solo aparece en tu máquina de prueba.",
+      "fecha": "2026-12-18"
+    }
+  },
+  "db": {
+    "edicion": 2,
+    "version": "2026.12.18.ed2",
+    "es_paga": true,
+    "url_db": "https://raw.githubusercontent.com/dieselwebapp-cpu/dieselweb-updates/main/db/igap_data_ed2.dbpkg",
+    "url_permisos_base": "https://raw.githubusercontent.com/dieselwebapp-cpu/dieselweb-updates/main/permisos/",
+    "titulo": "Nueva Base Edición 2 disponible",
+    "mensaje": "Incluye nuevos inyectores y mediciones GAP.\n\nValor: $XX.XXX — Enviá comprobante + tu Hardware ID a dieselwebapp@gmail.com para habilitar la descarga automática.",
+    "fecha": "2026-12-18"
+  }
+}
