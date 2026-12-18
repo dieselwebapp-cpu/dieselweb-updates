@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "format": "IGAPLIC01",
+    "hardware_id": "IGAP-73FF-B684-A2BC-5810",
+    "cliente": "Lucas",
+    "emitida": "2026-12-18",
+    "expira": "PERPETUA",
+    "edicion_db_max": 2,
+    "sealed_key_b64": "CB+qrmJmneBTu0pvjzy+homtwPcF/OEbwGXydj1F+PR22UypkV6KhLnQ8ey4Jdy2Wz0M+DEHJpVUD+J2"
+  },
+  "signature_b64": "XBx78zHl5uGnHugJT8/Ixi0Lq3Jn9W3vytx5Vl8TSQZbMGDZDTQI/WeT6AQB59uznCNerONWhzO3eDessicRBg=="
+}
