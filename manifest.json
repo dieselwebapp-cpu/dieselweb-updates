@@ -1,9 +1,9 @@
 {
   "aviso_global": {
-    "id": "bienvenida_v130",
-    "titulo": "Bienvenido a DieselWeb v1.3.0",
+    "id": "bienvenida_v140",
+    "titulo": "Bienvenido a DieselWeb v1.4.0",
     "mensaje": "Este es tu Buzón de Novedades.\n\nA través de este canal recibirás avisos importantes de soporte, comunicados técnicos y notificaciones cuando haya nuevas ediciones o ampliaciones de la base de datos de inyectores disponibles para tu equipo.",
-    "fecha": "2026-12-19"
+    "fecha": "2026-12-22"
   },
   "avisos_particulares": {},
   "db": {
